@@ -1,0 +1,65 @@
+.hero {
+  padding: 92px 0;
+  background: #fafafa; /* легкий фон как в фигме */
+}
+
+.hero-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+}
+
+.hero-content {
+  max-width: 588px;
+}
+
+.hero-content h1 {
+  font-family: 'Baloo 2', sans-serif; /* если подключил, иначе просто sans-serif */
+  font-weight: 800;
+  font-size: 48px;
+  line-height: 130%;
+  color: #272221;
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-size: 20px;
+  line-height: 130%;
+  color: #403937;
+  margin-bottom: 66px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* две колонки для иконок */
+  gap: 20px 40px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  color: #574f4d;
+}
+
+/* Стили для кружочков вокруг иконок */
+.benefit-item img {
+  width: 32px;
+  height: 32px;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.icon-orange { background: #C47F17; }
+.icon-gray   { background: #574F4D; }
+.icon-yellow { background: #DBAC2C; }
+.icon-purple { background: #8047F8; }
+
+.hero-image img {
+  width: 100%;
+  max-width: 476px;
+}

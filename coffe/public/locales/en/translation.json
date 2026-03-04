@@ -1,0 +1,74 @@
+{
+  "header": {
+    "location": "Porto Alegre, RS",
+    "cart_alt": "Cart"
+  },
+  "hero": {
+    "title1": "Find the perfect coffee for any time of day",
+    "subtitle": "With Coffee Delivery you receive your coffee wherever you are, at any time",
+    "secure1": "Simple and secure purchase",
+    "package": "Package keeps the coffee hot",
+    "delivery1": "Fast and tracked delivery",
+    "fresh": "Coffee arrives fresh"
+  },
+  "catalog": {
+    "title": "Our coffees",
+    "categories": {
+      "traditional": "TRADITIONAL",
+      "milk": "WITH MILK",
+      "special": "SPECIAL",
+      "cold": "ICED",
+      "alcoholic": "ALCOHOLIC"
+    },
+    "items": {
+      "expresso_trad": "Traditional Espresso",
+      "expresso_trad_desc": "The traditional coffee made with hot water and ground beans",
+      "expresso_amer": "American Espresso",
+      "expresso_amer_desc": "Diluted espresso, less intense than the traditional one",
+      "expresso_crem": "Creamy Espresso",
+      "expresso_crem_desc": "Traditional espresso coffee with creamy foam",
+      "expresso_gel": "Iced Espresso",
+      "expresso_gel_desc": "Drink prepared with espresso coffee and ice cubes",
+      "cafe_com_leite": "Coffee with Milk",
+      "cafe_com_leite_desc": "Half and half of traditional espresso with steamed milk",
+      "latte": "Latte",
+      "latte_desc": "A shot of espresso with double the milk and creamy foam",
+      "capuccino": "Cappuccino",
+      "capuccino_desc": "Drink with equal amounts of coffee, milk and foam",
+      "macchiato": "Macchiato",
+      "macchiato_desc": "Espresso coffee mixed with a little hot milk and foam",
+      "mocaccino": "Mocaccino",
+      "mocaccino_desc": "Espresso coffee with chocolate sauce, a little milk and foam",
+      "chocolate_quente": "Hot Chocolate",
+      "chocolate_quente_desc": "Drink made with chocolate dissolved in hot milk and cream",
+      "cubano": "Cuban",
+      "cubano_desc": "Iced espresso drink with rum, cream and mint",
+      "hawaiian": "Hawaiian",
+      "hawaiian_desc": "Sweetened drink prepared with coffee and coconut milk",
+      "arabe": "Arabic",
+      "arabe_desc": "Drink prepared with Arabic coffee beans and spices",
+      "irlandes": "Irish",
+      "irlandes_desc": "Coffee based drink, Irish whiskey, sugar and whipped cream"
+    }
+  },
+  "checkout": {
+    "title": "Complete your order",
+    "address_title": "Delivery Address",
+    "address_subtitle": "Enter the address where you want to receive your order",
+    "remove_button": "REMOVE",
+    "confirm_button": "CONFIRM ORDER",
+    "inputs": {
+      "street": "Street",
+      "number": "Number",
+      "complement": "Complement",
+      "district": "District",
+      "city": "City",
+      "optional": "Optional"
+    },
+    "summary": {
+      "total_items": "Total items",
+      "delivery": "Delivery",
+      "total": "Total"
+    }
+  }
+}

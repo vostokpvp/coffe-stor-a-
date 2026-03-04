@@ -1,0 +1,217 @@
+/* Основной контейнер */
+.checkout-container {
+  display: grid;
+  grid-template-columns: 1fr 448px;
+  gap: 32px;
+  padding: 40px 0;
+  align-items: flex-start;
+  background-color: #FAFAFA; /* Чуть сероватый фон для контраста с белыми блоками */
+}
+
+.section-title {
+  font-family: 'Baloo 2', cursive;
+  font-size: 18px;
+  color: #403937;
+  margin-bottom: 15px;
+}
+
+/* Общие стили для "карточек" */
+.address-form-box, .cart-summary-box {
+  background: #F3F2F2;
+  padding: 40px;
+  border-radius: 6px;
+}
+
+/* Тот самый скошенный угол у корзины */
+.cart-summary-box {
+  border-radius: 6px 44px;
+}
+
+/* Заголовки внутри блоков */
+.box-header {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.box-header p {
+  color: #403937;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.box-header span {
+  font-size: 14px;
+  color: #574F4D;
+}
+
+/* Сетка инпутов */
+.address-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.address-inputs input {
+  background: #EDEDED;
+  border: 1px solid #E6E5E5;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #574F4D;
+  outline-color: #DBAC2C;
+}
+
+.input-row {
+  display: flex;
+  gap: 12px;
+}
+
+.input-full { width: 100%; }
+.input-cep { width: 200px; }
+.input-city { flex: 1; }
+.input-uf { width: 60px; }
+
+/* Список товаров в корзине */
+.selected-coffee-item {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #E6E5E5;
+}
+
+.item-info {
+  display: flex;
+  gap: 20px;
+}
+
+.item-img-small {
+  width: 64px;
+  height: 64px;
+}
+
+.item-details p {
+  color: #403937;
+  margin-bottom: 8px;
+}
+
+.item-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Кнопки и счетчик */
+.counter-small {
+  background: #E6E5E5;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  border-radius: 6px;
+  gap: 8px;
+}
+
+.counter-small button {
+  background: none;
+  border: none;
+  color: #8047F8;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.remove-btn {
+  background: #E6E5E5;
+  border: none;
+  border-radius: 6px;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #574F4D;
+  font-size: 12px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.remove-btn:hover {
+  background: #D7D5D5;
+}
+
+/* Блок итогов */
+.totals {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.totals div {
+  display: flex;
+  justify-content: space-between;
+  color: #574F4D;
+  font-size: 14px;
+}
+
+.final-total {
+  font-size: 20px !important;
+  color: #403937 !important;
+  font-weight: bold;
+}
+
+/* Кнопка подтверждения */
+.confirm-order-btn {
+  width: 100%;
+  background: #DBAC2C;
+  color: #FFF;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.confirm-order-btn:hover {
+  background: #C47F17;
+} 
+.google-autocomplete-wrapper {
+  margin-bottom: 8px;
+}
+
+/* Стилизация контейнера селекта */
+.google-select__control {
+  background-color: #EDEDED !important;
+  border: 1px solid #E6E5E5 !important;
+  box-shadow: none !important;
+  border-radius: 4px !important;
+  cursor: text !important;
+}
+
+.google-select__control:hover {
+  border-color: #DBAC2C !important; /* Цвет как у твоих инпутов при наведении */
+}
+
+.google-select__placeholder {
+  color: #8D8686 !important;
+  font-size: 14px;
+}
+
+.google-select__single-value {
+  color: #574F4D !important;
+  font-size: 14px;
+}
+
+.google-select__menu {
+  background-color: #F3F2F2 !important;
+  border: 1px solid #E6E5E5 !important;
+  z-index: 999 !important;
+}
+
+.google-select__option--is-focused {
+  background-color: #EBEAEA !important;
+  color: #403937 !important;
+  cursor: pointer;
+}

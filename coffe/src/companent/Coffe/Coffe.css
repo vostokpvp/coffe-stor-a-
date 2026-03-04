@@ -1,0 +1,163 @@
+/* Ограничитель ширины, чтобы контент не разъезжался */
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.catalog {
+  padding: 32px 0 150px;
+}
+
+.catalog-title {  
+  font-family: 'Baloo 2', cursive;
+  font-size: 32px;
+  font-weight: 800;
+  color: #403937;
+  margin-bottom: 54px;
+}
+
+/* Сетка: 4 колонки, которые на маленьких экранах будут схлопываться */
+.coffee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(256px, 1fr));
+  gap: 40px 32px;
+}
+
+/* Сама карточка */
+.coffee-card {
+  background: #F3F2F2;
+  border-radius: 6px 36px;
+  padding: 0 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.coffee-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Эффект парящей чашки */
+.coffee-img {
+  width: 120px;
+  height: 120px;
+  margin-top: -20px; /* Чашка немного вылезает наверх */
+  margin-bottom: 12px;
+  object-fit: contain;
+}
+
+/* Теги (Traditional, Milk и т.д.) */
+.tags {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tag {
+  background: #F1E9C9;
+  color: #C47F17;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 100px;
+}
+
+.coffee-card h3 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 20px;
+  font-weight: 700;
+  color: #403937;
+  margin-bottom: 8px;
+}
+
+.description {
+  font-size: 14px;
+  color: #8D8686;
+  line-height: 1.3;
+  margin-bottom: 33px;
+}
+
+/* Футер карточки (Цена + Купить) */
+.card-footer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto; /* Прижимает к низу */
+}
+
+.price {
+  color: #574F4D;
+  font-size: 14px;
+}
+
+.price strong {
+  font-family: 'Baloo 2', cursive;
+  font-size: 24px;
+  font-weight: 800;
+  margin-left: 4px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Счетчик количества */
+.counter {
+  background: #E6E5E5;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  gap: 8px;
+}
+
+.counter button {
+  background: none;
+  border: none;
+  color: #8047F8;
+  font-size: 20px;
+  cursor: pointer;
+  transition: color 0.2s;
+  line-height: 1;
+}
+
+.counter button:hover {
+  color: #4B2995;
+}
+
+.counter span {
+  color: #272221;
+  font-size: 16px;
+  min-width: 20px;
+}
+
+/* Кнопка корзины в карточке */
+.cart-btn {
+  background: #4B2995;
+  border: none;
+  border-radius: 6px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cart-btn:hover {
+  background: #8047F8;
+}
+
+.cart-btn img {
+  width: 22px;
+  height: 22px;
+  filter: brightness(0) invert(1); /* Делает иконку белой */
+}

@@ -1,0 +1,89 @@
+.header {
+  padding: 32px 0;
+  background: #FAFAFA;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: 1120px; /* Чтобы не растягивалось на весь экран */
+  padding: 0 20px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.location-tag {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #EBE5F9;
+  color: #4B2995;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.cart-button {
+  background: #F1E9C9;
+  padding: 8px;
+  border-radius: 6px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #C47F17;
+  color: white;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+.language-container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: 8px; /* Отступ от локации */
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #574F4D; /* Цвет текста как в меню */
+  cursor: pointer;
+  padding: 4px;
+  transition: all 0.2s ease;
+  line-height: 1;
+}
+
+.lang-btn:hover {
+  color: #8047F8; /* Фиолетовый при наведении */
+}
+
+.lang-btn.active {
+  color: #4B2995; /* Насыщенный фиолетовый для активного */
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.lang-separator {
+  color: #E6E5E5;
+  font-size: 14px;
+  user-select: none;
+}
